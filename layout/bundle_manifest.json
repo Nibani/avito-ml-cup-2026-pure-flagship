@@ -1,0 +1,66 @@
+{
+  "status": "COMPLETE",
+  "scope": "super_s2_inputs_346",
+  "recipe_sha256": "93f3e7778e3bc45bd6017f48efb8999dc99825beaf6fb5c0d44f3afc056ab9d8",
+  "fixture": false,
+  "external_teacher": false,
+  "external_pack_fraction": 0.0,
+  "training_updates_on_val": 0,
+  "val_labels_used_in_pipeline": 0,
+  "test_labels_read": false,
+  "training_complete": true,
+  "val_target_scope": "supervised_stage2_val_only",
+  "assets": {
+    "layout_val.npz": "b4c32ea33ed4db7ffd2bc29eb6378a513ebe85e3ef7236780302a7f81f13162b",
+    "donors_val.npy": "5a0d82d8e7176a526c94c6b5adade3c7bee3815dc621be26d0023937649ac12c",
+    "stock_val.npy": "22e362a0470ea0f9cc25de259d0521e94f811f73d9713d9814176fdac8c0192f",
+    "layout_test.npz": "f6c6da090bcad3a22a67bca913dfc92cecb95e1e5e42cf197ea4314e9557b45e",
+    "donors_test.npy": "cd0c549dfd49859644724c086919e781a7cb0699bd1b91f8291f5f4980d37106",
+    "stock_test.npy": "c06642ac036cfba671c409ff9f764f59f95a7b427f61425030c4e5117ba54cda"
+  },
+  "keys": {
+    "val": {
+      "rows": 1389971,
+      "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21"
+    },
+    "test": {
+      "rows": 2904806,
+      "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+    }
+  },
+  "completion_log_sha256": "f818e3053d317b9e2c4c617176899d0f361984a10f53c8f4b9e592c62d59d4cb",
+  "seal_recovered_after_complete_projections": true,
+  "orth7": {
+    "A": 0.40401165970361624,
+    "A_disjoint": 0.4041510866568609,
+    "Oracle_B": 0.40408071628430103,
+    "D2xB": 0.40144525815748283,
+    "LU50": 0.3522135465606144,
+    "short20": 0.6080730707225527,
+    "unseen": 0.40611404065795415,
+    "counts": {
+      "A": 13741,
+      "A_disjoint": 13648,
+      "Oracle_B": 5496,
+      "D2xB": 2593,
+      "LU50": 571,
+      "short20": 2581,
+      "unseen": 5068
+    },
+    "M_len": 0.39729743532389356,
+    "M_len_live_projection": 0.39883743532389354,
+    "M_len_test_bin_coverage": 1.0
+  },
+  "orth7_reference": {
+    "val": {
+      "orth7p_source_sha256": "32f61cd3c70806d05f545ac7903657f07744e974de1a62a5723b550e2e0b4923",
+      "s19_source_sha256": "2ee796800b6d9241e35cc3fbce717f070825ec063ea7464d50c7853646d80b21"
+    },
+    "test": {
+      "orth7p_source_sha256": "5817241c125741ccf6383c76b361fa946bcae53e6ab2d29ade3813e1a85102cb",
+      "s19_source_sha256": "ab2989da37751825ea2d102fc13d3bf7f84dbe0faa6b8d900a75494f6c6f3bcc"
+    }
+  },
+  "peak_rss_mib": 1090.41,
+  "historical_val_cache_checked": true
+}

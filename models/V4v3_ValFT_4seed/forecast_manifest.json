@@ -1,0 +1,1177 @@
+{
+  "status": "COMPLETE",
+  "stage": "val_oof",
+  "arm": "valft_seed_merge_perfold_z_0712",
+  "fixture": false,
+  "slot_policy": "slot1_clean",
+  "external_teacher": false,
+  "external_pack_fraction": 0.0,
+  "test_labels_read": false,
+  "training_complete": true,
+  "valft_input": true,
+  "strict_user_oof": true,
+  "fold_sha256": "2d0bba8eb89d6b18dbb46797f6b63bb778bcc5d29f46b012cda989a11cf11c26",
+  "training_updates_on_val": 12806,
+  "val_labels_used_in_pipeline": 0,
+  "outer_folds": [
+    {
+      "excluded": [
+        0
+      ],
+      "fit_folds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    },
+    {
+      "excluded": [
+        1
+      ],
+      "fit_folds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    },
+    {
+      "excluded": [
+        2
+      ],
+      "fit_folds": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    },
+    {
+      "excluded": [
+        3
+      ],
+      "fit_folds": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    },
+    {
+      "excluded": [
+        4
+      ],
+      "fit_folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    }
+  ],
+  "val_aggregation": "feed_z_per_seed_then_seed_mean",
+  "test_aggregation": "per_fold_z_then_fold_and_seed_mean",
+  "predictions": {
+    "val": {
+      "file": "val_scores.npz",
+      "rows": 1389971,
+      "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21",
+      "sha256": "7dee7b5343d2015b957613a1883aabde9da8917605aeae19dcd33b2ac4c77712"
+    },
+    "test": {
+      "file": "test_scores.npz",
+      "rows": 2904806,
+      "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1",
+      "sha256": "aea2bc84e00468757927c1d29b2d0392be791bfb0b565ce4c20dc68553b97a99"
+    }
+  },
+  "sources": [
+    {
+      "directory": "B:\\avito ml\\work\\diag21\\kaggle_fleet_clean_0712\\out_v4v3_valft_s12\\v4v3_valft_s12\\valft-seed51512",
+      "manifest_sha256": "0364741f1af6883d62186deb9970edab7595679a266f3b388b86017f96454cd9",
+      "predictions": {
+        "val": {
+          "file": "val_scores.npz",
+          "rows": 1389971,
+          "sha256": "a123deee1de7cc80dd0b0e5ce55e6625aae8b8905366dac1846ad7778d6e9ce8",
+          "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21"
+        },
+        "test": {
+          "file": "test_scores.npz",
+          "rows": 2904806,
+          "sha256": "42a9eb2d1719b8348e6d0637d9251ce883a98cfcfafc5d3e97d952aacd61e59a",
+          "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+        }
+      },
+      "test_mode": "per_fold_z_matrix",
+      "test_source_files": [
+        {
+          "file": "per_fold_test_scores.npz",
+          "sha256": "84f33c6edf006c7a6caab7529c3b1890511dc4470219e52c53fc77956881927d"
+        }
+      ],
+      "outer_folds": [
+        {
+          "seed": 51512,
+          "excluded": [
+            0
+          ],
+          "fit_folds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fit_feeds": 11027,
+          "held_feeds": 3396,
+          "held_rows": 332210,
+          "fit_users_sha256": "e11b6706446599b591da9c8b8103d71e92bc60f1978853a2656caec40b6c8446",
+          "held_users_sha256": "798f4f9003745e19a0efe88f4299009c846c9a8d331a5ecf5af3618df0d13f6c",
+          "watch_users_sha256": "f2a276f8ba525f04dece02ba5dc586226c68db6d496824ae97508ba062e41707",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 294,
+            "watch_ndcg": [
+              0.3915136637537408,
+              0.39232336090444025
+            ],
+            "min_loss": 0.6058169603347778,
+            "max_loss": 3.8675103187561035,
+            "max_grad_before_clip": 1.3224339485168457,
+            "ema_head_max_abs_delta": 0.0033369967713952065,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 346,
+            "watch_ndcg": [],
+            "min_loss": 0.6446409821510315,
+            "max_loss": 3.9235637187957764,
+            "max_grad_before_clip": 1.2766987085342407,
+            "ema_head_max_abs_delta": 0.004655611235648394,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1310.67
+        },
+        {
+          "seed": 51512,
+          "excluded": [
+            1
+          ],
+          "fit_folds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fit_feeds": 11609,
+          "held_feeds": 2814,
+          "held_rows": 271247,
+          "fit_users_sha256": "c65491cd3a30f4cfc2eedf429d4dbc8e063030e5d39a25094d67044113f84a45",
+          "held_users_sha256": "761cdbf8e5e77ceb95701baa46677ea590245334d3aea482218e8f9d2d8818ce",
+          "watch_users_sha256": "3969e5c4909b3673b52eda060f139df46a477b12444727b44c0b73a43e0c9882",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 312,
+            "watch_ndcg": [
+              0.38612902949451944,
+              0.3863480027786781
+            ],
+            "min_loss": 0.5731180906295776,
+            "max_loss": 4.100921154022217,
+            "max_grad_before_clip": 1.149189829826355,
+            "ema_head_max_abs_delta": 0.003404797986149788,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 364,
+            "watch_ndcg": [],
+            "min_loss": 0.67743980884552,
+            "max_loss": 4.015161991119385,
+            "max_grad_before_clip": 1.0442709922790527,
+            "ema_head_max_abs_delta": 0.0037978291511535645,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1367.94
+        },
+        {
+          "seed": 51512,
+          "excluded": [
+            2
+          ],
+          "fit_folds": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "fit_feeds": 11680,
+          "held_feeds": 2743,
+          "held_rows": 267792,
+          "fit_users_sha256": "cc8f4c43568eec23d473a13ff5a58de52ba9723c5280683b5801a3cd4f6f4413",
+          "held_users_sha256": "77bc8fa858c2e0738ebf141f3f21c567340e3860cd5a51b6ea057fdf25c05260",
+          "watch_users_sha256": "7744e625c05d715c762492a1a09f2db039e27139721cfb1776ca26076a85ded6",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 314,
+            "watch_ndcg": [
+              0.40399604908926706,
+              0.40401869944870666
+            ],
+            "min_loss": 0.6219516396522522,
+            "max_loss": 4.161458969116211,
+            "max_grad_before_clip": 1.101123571395874,
+            "ema_head_max_abs_delta": 0.003656260669231415,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.6350275278091431,
+            "max_loss": 3.955825090408325,
+            "max_grad_before_clip": 1.0508395433425903,
+            "ema_head_max_abs_delta": 0.004016880877315998,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1372.77
+        },
+        {
+          "seed": 51512,
+          "excluded": [
+            3
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "fit_feeds": 11702,
+          "held_feeds": 2721,
+          "held_rows": 261760,
+          "fit_users_sha256": "3c26d24f4cd0752e292d2a22b48cbafd1285a11ab0876c0b829edcdfda2e6170",
+          "held_users_sha256": "e7617b163ff5390a722043f6792278383a539e711e72125cf41ac4ec7a9b2f52",
+          "watch_users_sha256": "269c994fe45c3006fef075c8c910d2eacd370b00766e57d530f6f5423319c72a",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 7.152557373046875e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 294,
+            "watch_ndcg": [
+              0.39282276469956184,
+              0.393971738104945
+            ],
+            "min_loss": 0.7002036571502686,
+            "max_loss": 4.172512054443359,
+            "max_grad_before_clip": 1.024443507194519,
+            "ema_head_max_abs_delta": 0.0038794532883912325,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.5991374850273132,
+            "max_loss": 4.116126537322998,
+            "max_grad_before_clip": 1.1643149852752686,
+            "ema_head_max_abs_delta": 0.0039741783402860165,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1340.53
+        },
+        {
+          "seed": 51512,
+          "excluded": [
+            4
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fit_feeds": 11674,
+          "held_feeds": 2749,
+          "held_rows": 256962,
+          "fit_users_sha256": "1d3c22c8779a6c26516d4178fc780543c769e110504e079629578acc874487fc",
+          "held_users_sha256": "1ec5b630914ef1ddcc374eb049d2184eb941ee3f67338e11ea11b933c62ff4f9",
+          "watch_users_sha256": "1b9ddbd906904a781f6dc250a48840ad062808c6875214db7246b3571dece27b",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 314,
+            "watch_ndcg": [
+              0.3879812844729027,
+              0.38937155605908785
+            ],
+            "min_loss": 0.616767168045044,
+            "max_loss": 3.8217625617980957,
+            "max_grad_before_clip": 1.1535446643829346,
+            "ema_head_max_abs_delta": 0.0028163304086774588,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.5939774513244629,
+            "max_loss": 4.060602188110352,
+            "max_grad_before_clip": 1.1392862796783447,
+            "ema_head_max_abs_delta": 0.0039988113567233086,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1341.86
+        }
+      ],
+      "training_updates_on_val": 3336,
+      "val_label_rows": 0
+    },
+    {
+      "directory": "B:\\avito ml\\work\\diag21\\kaggle_fleet_clean_0712\\out_v4v3_valft_s12\\v4v3_valft_s12\\valft-seed51513",
+      "manifest_sha256": "523ac837270498d973a37ae89045862ded08f592648f317030c6dfd59df2f4cf",
+      "predictions": {
+        "val": {
+          "file": "val_scores.npz",
+          "rows": 1389971,
+          "sha256": "3bc9445fa70cef1a835fcadd5a14cb206a4844a8c65918a32c7610eec034a051",
+          "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21"
+        },
+        "test": {
+          "file": "test_scores.npz",
+          "rows": 2904806,
+          "sha256": "ef17d551252a7d51d091e1b155e9103637ab1aa0856cd59db407e2ccf0e08952",
+          "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+        }
+      },
+      "test_mode": "per_fold_z_matrix",
+      "test_source_files": [
+        {
+          "file": "per_fold_test_scores.npz",
+          "sha256": "399e36e2d4c833f71328c351576a4bba78c1b14c3c3c644aa7690856bbcb2489"
+        }
+      ],
+      "outer_folds": [
+        {
+          "seed": 51513,
+          "excluded": [
+            0
+          ],
+          "fit_folds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fit_feeds": 11027,
+          "held_feeds": 3396,
+          "held_rows": 332210,
+          "fit_users_sha256": "e11b6706446599b591da9c8b8103d71e92bc60f1978853a2656caec40b6c8446",
+          "held_users_sha256": "798f4f9003745e19a0efe88f4299009c846c9a8d331a5ecf5af3618df0d13f6c",
+          "watch_users_sha256": "74511f69ef3678f2ea5ecf56f69bb132cf076169e8086f90393168ed870dac71",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 294,
+            "watch_ndcg": [
+              0.39634299994233135,
+              0.39587120397196257
+            ],
+            "min_loss": 0.6730414032936096,
+            "max_loss": 4.008681297302246,
+            "max_grad_before_clip": 1.1284027099609375,
+            "ema_head_max_abs_delta": 0.0031037188600748777,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 1,
+            "updates": 173,
+            "watch_ndcg": [],
+            "min_loss": 0.6280267238616943,
+            "max_loss": 4.2895002365112305,
+            "max_grad_before_clip": 1.4556466341018677,
+            "ema_head_max_abs_delta": 0.0016426513902842999,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1265.61
+        },
+        {
+          "seed": 51513,
+          "excluded": [
+            1
+          ],
+          "fit_folds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fit_feeds": 11609,
+          "held_feeds": 2814,
+          "held_rows": 271247,
+          "fit_users_sha256": "c65491cd3a30f4cfc2eedf429d4dbc8e063030e5d39a25094d67044113f84a45",
+          "held_users_sha256": "761cdbf8e5e77ceb95701baa46677ea590245334d3aea482218e8f9d2d8818ce",
+          "watch_users_sha256": "61d9a1477a54a3cf76e31ee037e5bafa232d72638e0538ad3e7f3ddc3478bbaa",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 7.152557373046875e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 312,
+            "watch_ndcg": [
+              0.3980161253307438,
+              0.39752460814321106
+            ],
+            "min_loss": 0.5686613321304321,
+            "max_loss": 4.098116874694824,
+            "max_grad_before_clip": 1.0290342569351196,
+            "ema_head_max_abs_delta": 0.0033969611395150423,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 1,
+            "updates": 182,
+            "watch_ndcg": [],
+            "min_loss": 0.5657309293746948,
+            "max_loss": 4.463740348815918,
+            "max_grad_before_clip": 1.1950703859329224,
+            "ema_head_max_abs_delta": 0.0016772147500887513,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 997.78
+        },
+        {
+          "seed": 51513,
+          "excluded": [
+            2
+          ],
+          "fit_folds": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "fit_feeds": 11680,
+          "held_feeds": 2743,
+          "held_rows": 267792,
+          "fit_users_sha256": "cc8f4c43568eec23d473a13ff5a58de52ba9723c5280683b5801a3cd4f6f4413",
+          "held_users_sha256": "77bc8fa858c2e0738ebf141f3f21c567340e3860cd5a51b6ea057fdf25c05260",
+          "watch_users_sha256": "5201ac699f27bd44f90c6dc8a39c75e055cf20619b9bd30001a007059d5add39",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 2.384185791015625e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 314,
+            "watch_ndcg": [
+              0.39976713039704803,
+              0.4000781561166635
+            ],
+            "min_loss": 0.5966508388519287,
+            "max_loss": 3.881424903869629,
+            "max_grad_before_clip": 1.0301352739334106,
+            "ema_head_max_abs_delta": 0.0034952727146446705,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.715815544128418,
+            "max_loss": 3.9509356021881104,
+            "max_grad_before_clip": 1.2748806476593018,
+            "ema_head_max_abs_delta": 0.004248292185366154,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1332.62
+        },
+        {
+          "seed": 51513,
+          "excluded": [
+            3
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "fit_feeds": 11702,
+          "held_feeds": 2721,
+          "held_rows": 261760,
+          "fit_users_sha256": "3c26d24f4cd0752e292d2a22b48cbafd1285a11ab0876c0b829edcdfda2e6170",
+          "held_users_sha256": "e7617b163ff5390a722043f6792278383a539e711e72125cf41ac4ec7a9b2f52",
+          "watch_users_sha256": "1f5d7356f68bf1464140d335c526550153346e8a239bf5dc87ee26c481b6d179",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 294,
+            "watch_ndcg": [
+              0.38490892352911865,
+              0.38604538412632367
+            ],
+            "min_loss": 0.6805580258369446,
+            "max_loss": 4.186269283294678,
+            "max_grad_before_clip": 1.1636813879013062,
+            "ema_head_max_abs_delta": 0.003380908165127039,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.6857011318206787,
+            "max_loss": 3.8407468795776367,
+            "max_grad_before_clip": 1.2493222951889038,
+            "ema_head_max_abs_delta": 0.004111603833734989,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1304.46
+        },
+        {
+          "seed": 51513,
+          "excluded": [
+            4
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fit_feeds": 11674,
+          "held_feeds": 2749,
+          "held_rows": 256962,
+          "fit_users_sha256": "1d3c22c8779a6c26516d4178fc780543c769e110504e079629578acc874487fc",
+          "held_users_sha256": "1ec5b630914ef1ddcc374eb049d2184eb941ee3f67338e11ea11b933c62ff4f9",
+          "watch_users_sha256": "ec1ab709f03f37137b09d76336cdf6561d16f6ac7c620bdfe5892ac4bb695d89",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 314,
+            "watch_ndcg": [
+              0.3937531965716258,
+              0.39436596616828407
+            ],
+            "min_loss": 0.6045434474945068,
+            "max_loss": 3.9089717864990234,
+            "max_grad_before_clip": 1.0966298580169678,
+            "ema_head_max_abs_delta": 0.0033657830208539963,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.5278239250183105,
+            "max_loss": 3.830057144165039,
+            "max_grad_before_clip": 1.29486882686615,
+            "ema_head_max_abs_delta": 0.00406648451462388,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1334.06
+        }
+      ],
+      "training_updates_on_val": 2981,
+      "val_label_rows": 0
+    },
+    {
+      "directory": "B:\\avito ml\\work\\diag21\\kaggle_fleet_clean_0712\\out_v4v3_valft_s34\\v4v3_valft_s34\\valft-seed51514",
+      "manifest_sha256": "7354d61a3b43aa6533fc5e7d4ad2d02bbcf457580c13210af225626d363ffe8b",
+      "predictions": {
+        "val": {
+          "file": "val_scores.npz",
+          "rows": 1389971,
+          "sha256": "e468e1b66964c87d21843c92817208a8af7bbbafc5f43bac8af568be6631ffd8",
+          "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21"
+        },
+        "test": {
+          "file": "test_scores.npz",
+          "rows": 2904806,
+          "sha256": "510c5c03b8e33984073e1c07c6a1ae1df8c77c12d6c14f51dadaf57e68cadc81",
+          "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+        }
+      },
+      "test_mode": "per_fold_z_matrix",
+      "test_source_files": [
+        {
+          "file": "per_fold_test_scores.npz",
+          "sha256": "d1ab527621357a823fe11dc240fb78010c0dfbb02c98d69fd73dd23ce7341e6c"
+        }
+      ],
+      "outer_folds": [
+        {
+          "seed": 51514,
+          "excluded": [
+            0
+          ],
+          "fit_folds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fit_feeds": 11027,
+          "held_feeds": 3396,
+          "held_rows": 332210,
+          "fit_users_sha256": "e11b6706446599b591da9c8b8103d71e92bc60f1978853a2656caec40b6c8446",
+          "held_users_sha256": "798f4f9003745e19a0efe88f4299009c846c9a8d331a5ecf5af3618df0d13f6c",
+          "watch_users_sha256": "0fd0907586aac6a77cd1dcd1baeed962e60766a34b288e080a0977ad89fcb5d3",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 294,
+            "watch_ndcg": [
+              0.3898897514848882,
+              0.3910002917554813
+            ],
+            "min_loss": 0.5537077784538269,
+            "max_loss": 3.7506072521209717,
+            "max_grad_before_clip": 1.1533674001693726,
+            "ema_head_max_abs_delta": 0.003257044358178973,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 346,
+            "watch_ndcg": [],
+            "min_loss": 0.6098739504814148,
+            "max_loss": 4.074509143829346,
+            "max_grad_before_clip": 1.2234599590301514,
+            "ema_head_max_abs_delta": 0.004260838497430086,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1477.11
+        },
+        {
+          "seed": 51514,
+          "excluded": [
+            1
+          ],
+          "fit_folds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fit_feeds": 11609,
+          "held_feeds": 2814,
+          "held_rows": 271247,
+          "fit_users_sha256": "c65491cd3a30f4cfc2eedf429d4dbc8e063030e5d39a25094d67044113f84a45",
+          "held_users_sha256": "761cdbf8e5e77ceb95701baa46677ea590245334d3aea482218e8f9d2d8818ce",
+          "watch_users_sha256": "313db3fdb862e76e0482012a5eff6908caa8e49f270b329a3cc3af00263dee27",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 7.152557373046875e-07,
+            "test": 3.5762786865234375e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 312,
+            "watch_ndcg": [
+              0.3799721440376824,
+              0.38035930746909
+            ],
+            "min_loss": 0.5774064064025879,
+            "max_loss": 4.146021366119385,
+            "max_grad_before_clip": 1.0682305097579956,
+            "ema_head_max_abs_delta": 0.003391728736460209,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 364,
+            "watch_ndcg": [],
+            "min_loss": 0.5462194681167603,
+            "max_loss": 3.937389373779297,
+            "max_grad_before_clip": 1.1386579275131226,
+            "ema_head_max_abs_delta": 0.0038995975628495216,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1229.5
+        },
+        {
+          "seed": 51514,
+          "excluded": [
+            2
+          ],
+          "fit_folds": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "fit_feeds": 11680,
+          "held_feeds": 2743,
+          "held_rows": 267792,
+          "fit_users_sha256": "cc8f4c43568eec23d473a13ff5a58de52ba9723c5280683b5801a3cd4f6f4413",
+          "held_users_sha256": "77bc8fa858c2e0738ebf141f3f21c567340e3860cd5a51b6ea057fdf25c05260",
+          "watch_users_sha256": "40203fe033031960c20d865079f36bb0f83aa34b037f5db5c15b83b618c863aa",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 294,
+            "watch_ndcg": [
+              0.3945024063344073,
+              0.39564380889878575
+            ],
+            "min_loss": 0.526177167892456,
+            "max_loss": 3.8065052032470703,
+            "max_grad_before_clip": 1.1428200006484985,
+            "ema_head_max_abs_delta": 0.003177253995090723,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.6045334339141846,
+            "max_loss": 3.7911438941955566,
+            "max_grad_before_clip": 1.2664467096328735,
+            "ema_head_max_abs_delta": 0.003969056066125631,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1196.51
+        },
+        {
+          "seed": 51514,
+          "excluded": [
+            3
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "fit_feeds": 11702,
+          "held_feeds": 2721,
+          "held_rows": 261760,
+          "fit_users_sha256": "3c26d24f4cd0752e292d2a22b48cbafd1285a11ab0876c0b829edcdfda2e6170",
+          "held_users_sha256": "e7617b163ff5390a722043f6792278383a539e711e72125cf41ac4ec7a9b2f52",
+          "watch_users_sha256": "07391003d247381e462b0d98fdfa1980857b7022f88e7979cf2fe5ee69fbceeb",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 314,
+            "watch_ndcg": [
+              0.390100608239978,
+              0.39025273632691193
+            ],
+            "min_loss": 0.5720714330673218,
+            "max_loss": 4.030007839202881,
+            "max_grad_before_clip": 0.9733067750930786,
+            "ema_head_max_abs_delta": 0.0036689487751573324,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.6335674524307251,
+            "max_loss": 3.962498426437378,
+            "max_grad_before_clip": 1.0893633365631104,
+            "ema_head_max_abs_delta": 0.004192248918116093,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1238.03
+        },
+        {
+          "seed": 51514,
+          "excluded": [
+            4
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fit_feeds": 11674,
+          "held_feeds": 2749,
+          "held_rows": 256962,
+          "fit_users_sha256": "1d3c22c8779a6c26516d4178fc780543c769e110504e079629578acc874487fc",
+          "held_users_sha256": "1ec5b630914ef1ddcc374eb049d2184eb941ee3f67338e11ea11b933c62ff4f9",
+          "watch_users_sha256": "17c4629b4db2d3449d884bd0740fd3ce5fa2401db252d18aa8f35d0e073809be",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 314,
+            "watch_ndcg": [
+              0.4008397732881473,
+              0.39978554643342523
+            ],
+            "min_loss": 0.6381984949111938,
+            "max_loss": 4.001559734344482,
+            "max_grad_before_clip": 1.0300372838974,
+            "ema_head_max_abs_delta": 0.0032080686651170254,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 1,
+            "updates": 183,
+            "watch_ndcg": [],
+            "min_loss": 0.5479426383972168,
+            "max_loss": 3.7620623111724854,
+            "max_grad_before_clip": 1.2149256467819214,
+            "ema_head_max_abs_delta": 0.0017613747622817755,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 926.81
+        }
+      ],
+      "training_updates_on_val": 3153,
+      "val_label_rows": 0
+    },
+    {
+      "directory": "B:\\avito ml\\work\\diag21\\kaggle_fleet_clean_0712\\out_v4v3_valft_s34\\v4v3_valft_s34\\valft-seed51515",
+      "manifest_sha256": "2114a2e23e59e026e42dc21057e525ec9a1c1bb390e245369ca309d8beeeb758",
+      "predictions": {
+        "val": {
+          "file": "val_scores.npz",
+          "rows": 1389971,
+          "sha256": "d9a0381d57f8a76221eafab3a3fac17094119a4c9aa7e8029fa4036360617311",
+          "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21"
+        },
+        "test": {
+          "file": "test_scores.npz",
+          "rows": 2904806,
+          "sha256": "d43dc1764330909c24b10ef132843ec9d9870916c019eee54a9a34ce341b6000",
+          "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+        }
+      },
+      "test_mode": "per_fold_z_matrix",
+      "test_source_files": [
+        {
+          "file": "per_fold_test_scores.npz",
+          "sha256": "4faac8459494d5fd6ff0d668cc5b64c4a55b3f4b4c9c0ac9e16ad6d8ff028992"
+        }
+      ],
+      "outer_folds": [
+        {
+          "seed": 51515,
+          "excluded": [
+            0
+          ],
+          "fit_folds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fit_feeds": 11027,
+          "held_feeds": 3396,
+          "held_rows": 332210,
+          "fit_users_sha256": "e11b6706446599b591da9c8b8103d71e92bc60f1978853a2656caec40b6c8446",
+          "held_users_sha256": "798f4f9003745e19a0efe88f4299009c846c9a8d331a5ecf5af3618df0d13f6c",
+          "watch_users_sha256": "78e64c449a3890c9b17010b4401d22a375a3b5b6c670048c770b850a1beb32f9",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 3.5762786865234375e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 294,
+            "watch_ndcg": [
+              0.38524385140238954,
+              0.3862598984248845
+            ],
+            "min_loss": 0.5931783318519592,
+            "max_loss": 3.9588637351989746,
+            "max_grad_before_clip": 1.0821940898895264,
+            "ema_head_max_abs_delta": 0.0032654525712132454,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 346,
+            "watch_ndcg": [],
+            "min_loss": 0.5323507785797119,
+            "max_loss": 4.222046375274658,
+            "max_grad_before_clip": 1.586538553237915,
+            "ema_head_max_abs_delta": 0.003698911052197218,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1477.69
+        },
+        {
+          "seed": 51515,
+          "excluded": [
+            1
+          ],
+          "fit_folds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fit_feeds": 11609,
+          "held_feeds": 2814,
+          "held_rows": 271247,
+          "fit_users_sha256": "c65491cd3a30f4cfc2eedf429d4dbc8e063030e5d39a25094d67044113f84a45",
+          "held_users_sha256": "761cdbf8e5e77ceb95701baa46677ea590245334d3aea482218e8f9d2d8818ce",
+          "watch_users_sha256": "a6c321b40d6bc1ed28335df356fd2a0197701781c38daabe82dbfb6896299260",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 312,
+            "watch_ndcg": [
+              0.3892122830126996,
+              0.38970561605084997
+            ],
+            "min_loss": 0.618026614189148,
+            "max_loss": 4.323965072631836,
+            "max_grad_before_clip": 1.042680025100708,
+            "ema_head_max_abs_delta": 0.003421897767111659,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 364,
+            "watch_ndcg": [],
+            "min_loss": 0.4491933584213257,
+            "max_loss": 4.402185440063477,
+            "max_grad_before_clip": 1.2595103979110718,
+            "ema_head_max_abs_delta": 0.004141862969845533,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1256.89
+        },
+        {
+          "seed": 51515,
+          "excluded": [
+            2
+          ],
+          "fit_folds": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "fit_feeds": 11680,
+          "held_feeds": 2743,
+          "held_rows": 267792,
+          "fit_users_sha256": "cc8f4c43568eec23d473a13ff5a58de52ba9723c5280683b5801a3cd4f6f4413",
+          "held_users_sha256": "77bc8fa858c2e0738ebf141f3f21c567340e3860cd5a51b6ea057fdf25c05260",
+          "watch_users_sha256": "54f6cf0b72368fa554e1062708e231faa44021785f9698621077fdfc5812358e",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 314,
+            "watch_ndcg": [
+              0.38907987303321573,
+              0.38942103645329273
+            ],
+            "min_loss": 0.5427323579788208,
+            "max_loss": 4.0907440185546875,
+            "max_grad_before_clip": 1.1323065757751465,
+            "ema_head_max_abs_delta": 0.00316559337079525,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.6385364532470703,
+            "max_loss": 3.883913516998291,
+            "max_grad_before_clip": 1.2346080541610718,
+            "ema_head_max_abs_delta": 0.003608320839703083,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1254.63
+        },
+        {
+          "seed": 51515,
+          "excluded": [
+            3
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "fit_feeds": 11702,
+          "held_feeds": 2721,
+          "held_rows": 261760,
+          "fit_users_sha256": "3c26d24f4cd0752e292d2a22b48cbafd1285a11ab0876c0b829edcdfda2e6170",
+          "held_users_sha256": "e7617b163ff5390a722043f6792278383a539e711e72125cf41ac4ec7a9b2f52",
+          "watch_users_sha256": "9d45a300eef9e8db820100578d0f43f035c91449481b48593a21011d5a95ac83",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 4.76837158203125e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 294,
+            "watch_ndcg": [
+              0.3906444590757265,
+              0.3919805403694589
+            ],
+            "min_loss": 0.6590203642845154,
+            "max_loss": 4.118833541870117,
+            "max_grad_before_clip": 1.1316273212432861,
+            "ema_head_max_abs_delta": 0.003126471070572734,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.666117787361145,
+            "max_loss": 4.05241584777832,
+            "max_grad_before_clip": 1.0124567747116089,
+            "ema_head_max_abs_delta": 0.004236258566379547,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1234.48
+        },
+        {
+          "seed": 51515,
+          "excluded": [
+            4
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fit_feeds": 11674,
+          "held_feeds": 2749,
+          "held_rows": 256962,
+          "fit_users_sha256": "1d3c22c8779a6c26516d4178fc780543c769e110504e079629578acc874487fc",
+          "held_users_sha256": "1ec5b630914ef1ddcc374eb049d2184eb941ee3f67338e11ea11b933c62ff4f9",
+          "watch_users_sha256": "7289f49f49b099388906b5ad6ab09747d37c3c471ac919aed88075ae8064272e",
+          "disjoint_users": true,
+          "position_probe_fp32": {
+            "val": 4.76837158203125e-07,
+            "test": 2.384185791015625e-07
+          },
+          "trial": {
+            "epochs": 2,
+            "updates": 314,
+            "watch_ndcg": [
+              0.3898994601918278,
+              0.3900646366887882
+            ],
+            "min_loss": 0.6535662412643433,
+            "max_loss": 3.9568119049072266,
+            "max_grad_before_clip": 0.9902464747428894,
+            "ema_head_max_abs_delta": 0.0036243970971554518,
+            "fp16_retries": 0
+          },
+          "refit": {
+            "epochs": 2,
+            "updates": 366,
+            "watch_ndcg": [],
+            "min_loss": 0.47684407234191895,
+            "max_loss": 4.1024885177612305,
+            "max_grad_before_clip": 1.158441424369812,
+            "ema_head_max_abs_delta": 0.004278180655092001,
+            "fp16_retries": 0
+          },
+          "test_labels_read": false,
+          "seconds": 1239.47
+        }
+      ],
+      "training_updates_on_val": 3336,
+      "val_label_rows": 0
+    }
+  ]
+}

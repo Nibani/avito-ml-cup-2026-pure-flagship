@@ -1,0 +1,472 @@
+{
+  "status": "COMPLETE",
+  "stage": "val_oof",
+  "arm": "valft_seed_merge_perfold_z_0712",
+  "fixture": false,
+  "slot_policy": "slot1_clean",
+  "external_teacher": false,
+  "external_pack_fraction": 0.0,
+  "test_labels_read": false,
+  "training_complete": true,
+  "valft_input": true,
+  "strict_user_oof": true,
+  "fold_sha256": "2d0bba8eb89d6b18dbb46797f6b63bb778bcc5d29f46b012cda989a11cf11c26",
+  "training_updates_on_val": 10409,
+  "val_labels_used_in_pipeline": 4169913,
+  "outer_folds": [
+    {
+      "excluded": [
+        0
+      ],
+      "fit_folds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    },
+    {
+      "excluded": [
+        1
+      ],
+      "fit_folds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    },
+    {
+      "excluded": [
+        2
+      ],
+      "fit_folds": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    },
+    {
+      "excluded": [
+        3
+      ],
+      "fit_folds": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    },
+    {
+      "excluded": [
+        4
+      ],
+      "fit_folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "disjoint_users": true,
+      "used_pl": false
+    }
+  ],
+  "val_aggregation": "feed_z_per_seed_then_seed_mean",
+  "test_aggregation": "mixed_per_fold_z_and_seed_z_then_seed_mean",
+  "predictions": {
+    "val": {
+      "file": "val_scores.npz",
+      "rows": 1389971,
+      "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21",
+      "sha256": "1630ac9e8177702d3568d950f7d3b04a76fb633af2f07650091d57fa1f9eb569"
+    },
+    "test": {
+      "file": "test_scores.npz",
+      "rows": 2904806,
+      "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1",
+      "sha256": "d0cbd5a3f58bcb498d8d1a0cde70319721398d6e5cdc7d06e6bb450ac31ca172"
+    }
+  },
+  "sources": [
+    {
+      "directory": "B:\\avito ml\\work\\diag21\\kaggle_fleet_clean_0712\\out_m2cfv3_valft_v1\\m2cfv3_valft_v1\\valft-seed51512",
+      "manifest_sha256": "c619180bae6f7419978fbad9683b374ed4bfe38f7d8cdc2c3fbed34ba4c55a16",
+      "predictions": {
+        "val": {
+          "file": "val_scores.npz",
+          "sha256": "219f107e1276f89468baa25e01114c70b241f9011f946afc132a4931b36ea318",
+          "rows": 1389971,
+          "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21"
+        },
+        "test": {
+          "file": "test_scores.npz",
+          "sha256": "92858646e42904f9c3aa84fc372023539e442f6a4f4b47ee2bb99a6e56f4ec4e",
+          "rows": 2904806,
+          "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+        }
+      },
+      "test_mode": "test_scores_seed_z",
+      "test_source_files": [
+        {
+          "file": "test_scores.npz",
+          "sha256": "92858646e42904f9c3aa84fc372023539e442f6a4f4b47ee2bb99a6e56f4ec4e",
+          "rows": 2904806,
+          "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+        }
+      ],
+      "outer_folds": [
+        {
+          "excluded": [
+            0
+          ],
+          "fit_folds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fit_users_sha256": "e11b6706446599b591da9c8b8103d71e92bc60f1978853a2656caec40b6c8446",
+          "held_users_sha256": "798f4f9003745e19a0efe88f4299009c846c9a8d331a5ecf5af3618df0d13f6c",
+          "watch_users_sha256": "f2a276f8ba525f04dece02ba5dc586226c68db6d496824ae97508ba062e41707",
+          "inner_train_users_sha256": "4296b38d0cce7b195e4616dcba58687e1e38682bde25f496f6e2289a177841ab",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            1
+          ],
+          "fit_folds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fit_users_sha256": "c65491cd3a30f4cfc2eedf429d4dbc8e063030e5d39a25094d67044113f84a45",
+          "held_users_sha256": "761cdbf8e5e77ceb95701baa46677ea590245334d3aea482218e8f9d2d8818ce",
+          "watch_users_sha256": "3969e5c4909b3673b52eda060f139df46a477b12444727b44c0b73a43e0c9882",
+          "inner_train_users_sha256": "058108eaad36a9695010e8da5697408964c435c803d3eb1d3484dafed7714144",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            2
+          ],
+          "fit_folds": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "fit_users_sha256": "cc8f4c43568eec23d473a13ff5a58de52ba9723c5280683b5801a3cd4f6f4413",
+          "held_users_sha256": "77bc8fa858c2e0738ebf141f3f21c567340e3860cd5a51b6ea057fdf25c05260",
+          "watch_users_sha256": "7744e625c05d715c762492a1a09f2db039e27139721cfb1776ca26076a85ded6",
+          "inner_train_users_sha256": "f2614951f7c4e4a0909a724697402f905b712815cd838833315a8febf94cfd22",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            3
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "fit_users_sha256": "3c26d24f4cd0752e292d2a22b48cbafd1285a11ab0876c0b829edcdfda2e6170",
+          "held_users_sha256": "e7617b163ff5390a722043f6792278383a539e711e72125cf41ac4ec7a9b2f52",
+          "watch_users_sha256": "269c994fe45c3006fef075c8c910d2eacd370b00766e57d530f6f5423319c72a",
+          "inner_train_users_sha256": "97222ddca9d9e4fbdf1e0ba86455a59cea8ec0cefa54df63cf3a4654dbc3f947",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            4
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fit_users_sha256": "1d3c22c8779a6c26516d4178fc780543c769e110504e079629578acc874487fc",
+          "held_users_sha256": "1ec5b630914ef1ddcc374eb049d2184eb941ee3f67338e11ea11b933c62ff4f9",
+          "watch_users_sha256": "1b9ddbd906904a781f6dc250a48840ad062808c6875214db7246b3571dece27b",
+          "inner_train_users_sha256": "ce3eb97fdf5d62f863a894812c0b7195b77455b9863417d8d1a2ac4e615af59b",
+          "used_pl": false
+        }
+      ],
+      "training_updates_on_val": 3814,
+      "val_label_rows": 1389971
+    },
+    {
+      "directory": "B:\\avito ml\\work\\diag21\\kaggle_fleet_clean_0712\\out_m2cfv3_valft_s23\\m2cfv3_valft_v1\\valft-seed51513",
+      "manifest_sha256": "78484f9325af8f696939dd3c47b94b851ce8534013494278e4c3623f97a8f6b6",
+      "predictions": {
+        "val": {
+          "file": "val_scores.npz",
+          "sha256": "9a8335621a75f70971f6faac2513f0f101eca129c0090f9ea029a6fa86ef0efe",
+          "rows": 1389971,
+          "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21"
+        },
+        "test": {
+          "file": "test_scores.npz",
+          "sha256": "e82032475f69f521f4649702248fb36ed21c963deb56dffb96b8410e48086bc0",
+          "rows": 2904806,
+          "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+        }
+      },
+      "test_mode": "per_fold_z_npz",
+      "test_source_files": [
+        {
+          "fold": 0,
+          "file": "test_scores_ex0.npz",
+          "sha256": "c20504060cc5a488f8f4bd11d06dd647f1bab9371b72da88bb3e2f01887c3355"
+        },
+        {
+          "fold": 1,
+          "file": "test_scores_ex1.npz",
+          "sha256": "d9778696517422b376fbcc63e167fe54df9a2f95d24369abb213cac3563821fb"
+        },
+        {
+          "fold": 2,
+          "file": "test_scores_ex2.npz",
+          "sha256": "9bd45e5486a8eec74a76208ac0eb9939830c13891f626dd043dd2de639bc1076"
+        },
+        {
+          "fold": 3,
+          "file": "test_scores_ex3.npz",
+          "sha256": "e38503b3f058e4448870a61b75a089b9cc0a9e1f912b32a993a90965677282b4"
+        },
+        {
+          "fold": 4,
+          "file": "test_scores_ex4.npz",
+          "sha256": "d9f7055753c6fec22e4c1dbc29fa1f2e5ecbbe5b50664cbd0060bf77605e630b"
+        }
+      ],
+      "outer_folds": [
+        {
+          "excluded": [
+            0
+          ],
+          "fit_folds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fit_users_sha256": "e11b6706446599b591da9c8b8103d71e92bc60f1978853a2656caec40b6c8446",
+          "held_users_sha256": "798f4f9003745e19a0efe88f4299009c846c9a8d331a5ecf5af3618df0d13f6c",
+          "watch_users_sha256": "74511f69ef3678f2ea5ecf56f69bb132cf076169e8086f90393168ed870dac71",
+          "inner_train_users_sha256": "02a91a69a80b683c52134b2f45be883b16049f87d39cda53eb21a240a3138a1d",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            1
+          ],
+          "fit_folds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fit_users_sha256": "c65491cd3a30f4cfc2eedf429d4dbc8e063030e5d39a25094d67044113f84a45",
+          "held_users_sha256": "761cdbf8e5e77ceb95701baa46677ea590245334d3aea482218e8f9d2d8818ce",
+          "watch_users_sha256": "61d9a1477a54a3cf76e31ee037e5bafa232d72638e0538ad3e7f3ddc3478bbaa",
+          "inner_train_users_sha256": "e7009331ad45cf8002fc45d26ac15f812932fa8def49e7e7ecd8f73527b06b5a",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            2
+          ],
+          "fit_folds": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "fit_users_sha256": "cc8f4c43568eec23d473a13ff5a58de52ba9723c5280683b5801a3cd4f6f4413",
+          "held_users_sha256": "77bc8fa858c2e0738ebf141f3f21c567340e3860cd5a51b6ea057fdf25c05260",
+          "watch_users_sha256": "5201ac699f27bd44f90c6dc8a39c75e055cf20619b9bd30001a007059d5add39",
+          "inner_train_users_sha256": "05b9eeafd04028b3f11ac0c187a3cdc0124fa447bc7776811255f5c231dbc476",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            3
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "fit_users_sha256": "3c26d24f4cd0752e292d2a22b48cbafd1285a11ab0876c0b829edcdfda2e6170",
+          "held_users_sha256": "e7617b163ff5390a722043f6792278383a539e711e72125cf41ac4ec7a9b2f52",
+          "watch_users_sha256": "1f5d7356f68bf1464140d335c526550153346e8a239bf5dc87ee26c481b6d179",
+          "inner_train_users_sha256": "7cdb8c9be1f577fd3f444b927eda74882d746eb90426498f9f190aa15fb3c17e",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            4
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fit_users_sha256": "1d3c22c8779a6c26516d4178fc780543c769e110504e079629578acc874487fc",
+          "held_users_sha256": "1ec5b630914ef1ddcc374eb049d2184eb941ee3f67338e11ea11b933c62ff4f9",
+          "watch_users_sha256": "ec1ab709f03f37137b09d76336cdf6561d16f6ac7c620bdfe5892ac4bb695d89",
+          "inner_train_users_sha256": "a5f6ef0d53ee5502f85abdc261860ac7e5371c77cf38cc85b33d5eca7f9ed9f3",
+          "used_pl": false
+        }
+      ],
+      "training_updates_on_val": 3146,
+      "val_label_rows": 1389971
+    },
+    {
+      "directory": "B:\\avito ml\\work\\diag21\\kaggle_fleet_clean_0712\\out_m2cfv3_valft_s23\\m2cfv3_valft_v1\\valft-seed51514",
+      "manifest_sha256": "ddc6454ab0e82622fa05105efb8c725dc909a38c4f5caef418e5e159061b1738",
+      "predictions": {
+        "val": {
+          "file": "val_scores.npz",
+          "sha256": "2bd3874eff2ceb03702a7094c59d8a07a29e81e697c1833452465b2869219d28",
+          "rows": 1389971,
+          "keys_sha256": "58b9e6c570b384c4396c9c5ba4dec5f7e878ddce3b01e84980c60f199bf5ed21"
+        },
+        "test": {
+          "file": "test_scores.npz",
+          "sha256": "8cb4bb261f197fa8c0ba8e149b69ed76fa7acfc5cc145b4a52cf0a2eacc167c9",
+          "rows": 2904806,
+          "keys_sha256": "2b53b31ac75183d65f5020626f6edbd0fe17506b20d6c8a20bdf3e20fe966ff1"
+        }
+      },
+      "test_mode": "per_fold_z_npz",
+      "test_source_files": [
+        {
+          "fold": 0,
+          "file": "test_scores_ex0.npz",
+          "sha256": "4381abdcc0a763db640f233a1d1f91f41bfae3ecdbb4168bff9fb2549e5f8a60"
+        },
+        {
+          "fold": 1,
+          "file": "test_scores_ex1.npz",
+          "sha256": "e4b142ba0442dce65b90826126e00481bf51ead38779a9d7d4c50ef702f8e39d"
+        },
+        {
+          "fold": 2,
+          "file": "test_scores_ex2.npz",
+          "sha256": "76dbe924db79ce97a9f78d0b5604bf405b39b431279334c407034dafd8b886a9"
+        },
+        {
+          "fold": 3,
+          "file": "test_scores_ex3.npz",
+          "sha256": "69868f2070985e95590c25d5aeb88649db4e0644a17c4533909c69f62424e2df"
+        },
+        {
+          "fold": 4,
+          "file": "test_scores_ex4.npz",
+          "sha256": "11c803020ac41bece4ab85875479fc32b8f69bf94b98acbea9b7f50474684271"
+        }
+      ],
+      "outer_folds": [
+        {
+          "excluded": [
+            0
+          ],
+          "fit_folds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fit_users_sha256": "e11b6706446599b591da9c8b8103d71e92bc60f1978853a2656caec40b6c8446",
+          "held_users_sha256": "798f4f9003745e19a0efe88f4299009c846c9a8d331a5ecf5af3618df0d13f6c",
+          "watch_users_sha256": "0fd0907586aac6a77cd1dcd1baeed962e60766a34b288e080a0977ad89fcb5d3",
+          "inner_train_users_sha256": "6acf9ea808e2acc2692f1f45f7eb0b20b2fd1f2c7c19e2a345abfcf7cd278eb4",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            1
+          ],
+          "fit_folds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fit_users_sha256": "c65491cd3a30f4cfc2eedf429d4dbc8e063030e5d39a25094d67044113f84a45",
+          "held_users_sha256": "761cdbf8e5e77ceb95701baa46677ea590245334d3aea482218e8f9d2d8818ce",
+          "watch_users_sha256": "313db3fdb862e76e0482012a5eff6908caa8e49f270b329a3cc3af00263dee27",
+          "inner_train_users_sha256": "d2e1e12e4ca6bb447579b14e7fa6ef78040f954833cdee919c3265da360981ba",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            2
+          ],
+          "fit_folds": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "fit_users_sha256": "cc8f4c43568eec23d473a13ff5a58de52ba9723c5280683b5801a3cd4f6f4413",
+          "held_users_sha256": "77bc8fa858c2e0738ebf141f3f21c567340e3860cd5a51b6ea057fdf25c05260",
+          "watch_users_sha256": "40203fe033031960c20d865079f36bb0f83aa34b037f5db5c15b83b618c863aa",
+          "inner_train_users_sha256": "52f2038993d154dcb9ec10698eabcd3a2c8d31d14bca68ce8aacb90899d67f2b",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            3
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "fit_users_sha256": "3c26d24f4cd0752e292d2a22b48cbafd1285a11ab0876c0b829edcdfda2e6170",
+          "held_users_sha256": "e7617b163ff5390a722043f6792278383a539e711e72125cf41ac4ec7a9b2f52",
+          "watch_users_sha256": "07391003d247381e462b0d98fdfa1980857b7022f88e7979cf2fe5ee69fbceeb",
+          "inner_train_users_sha256": "f7f27a47590fc1aaff117b0c2e183942c2e1c360cf4c4d3d2ce4e232dab36733",
+          "used_pl": false
+        },
+        {
+          "excluded": [
+            4
+          ],
+          "fit_folds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fit_users_sha256": "1d3c22c8779a6c26516d4178fc780543c769e110504e079629578acc874487fc",
+          "held_users_sha256": "1ec5b630914ef1ddcc374eb049d2184eb941ee3f67338e11ea11b933c62ff4f9",
+          "watch_users_sha256": "17c4629b4db2d3449d884bd0740fd3ce5fa2401db252d18aa8f35d0e073809be",
+          "inner_train_users_sha256": "f1266ae9ee36c1f3957058234406a466a82dec2940659eea2ee783d84f4e1521",
+          "used_pl": false
+        }
+      ],
+      "training_updates_on_val": 3449,
+      "val_label_rows": 1389971
+    }
+  ]
+}
