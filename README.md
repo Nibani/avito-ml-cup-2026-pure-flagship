@@ -1,6 +1,6 @@
 # Avito Tech ML Cup 2026 — Персональное ранжирование
 
-Решение команды **Secret chinese team** для соревнования [Avito Tech ML Cup 2026](https://ods.ai/competitions/avitotechrecsys2026). Полностью самостоятельная разработка на данных соревнования: код всех этапов обучения и сборки ансамбля лежит в этом репозитории, а бинарные компоненты моделей для быстрого воспроизведения выложены в [Releases (`v1.0`)](https://github.com/Nibani/avito-ml-cup-2026-pure-flagship/releases/tag/v1.0).
+Решение команды **Secret chinese team** для соревнования [Avito Tech ML Cup 2026](https://ods.ai/competitions/avitotechrecsys2026). Полностью самостоятельная разработка на данных соревнования: код всех этапов обучения и сборки ансамбля лежит в этом репозитории, а полный архив с бинарными компонентами моделей для быстрого воспроизведения выложен на [Яндекс Диске](https://disk.yandex.ru/d/HEoqy2SeVETbZw) (`Avito_Gen45_Pure_Flagship_Project_0812.zip`, ~794 МБ).
 
 ## Задача и валидация
 
@@ -47,7 +47,7 @@
 
 ## Воспроизведение
 
-1. Скачать части архива из [Releases (`v1.0`)](https://github.com/Nibani/avito-ml-cup-2026-pure-flagship/releases/tag/v1.0), склеить и распаковать (`cat Avito_Gen45_Pure_Flagship_Project_0812.zip.* > Avito_Gen45_Pure_Flagship_Project_0812.zip && unzip Avito_Gen45_Pure_Flagship_Project_0812.zip`, либо распаковать `.001` через 7-Zip).
+1. Скачать и распаковать полный архив с бинарными компонентами с [Яндекс Диска](https://disk.yandex.ru/d/HEoqy2SeVETbZw) (`Avito_Gen45_Pure_Flagship_Project_0812.zip`).
 2. Запустить сборку финального файла предсказаний:
 
 ```bash
