@@ -47,7 +47,7 @@
 
 ## Воспроизведение
 
-1. Скачать и распаковать архив с бинарными компонентами из [Releases (`v1.0`)](https://github.com/Nibani/avito-ml-cup-2026-pure-flagship/releases/tag/v1.0) (`Avito_Gen45_Pure_Flagship_Project_0812.zip`).
+1. Скачать части архива из [Releases (`v1.0`)](https://github.com/Nibani/avito-ml-cup-2026-pure-flagship/releases/tag/v1.0), склеить и распаковать (`cat Avito_Gen45_Pure_Flagship_Project_0812.zip.* > Avito_Gen45_Pure_Flagship_Project_0812.zip && unzip Avito_Gen45_Pure_Flagship_Project_0812.zip`, либо распаковать `.001` через 7-Zip).
 2. Запустить сборку финального файла предсказаний:
 
 ```bash
